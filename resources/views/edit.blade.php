@@ -1,4 +1,4 @@
-@extends('layouts.app')
+@extends('main.main')
 
 @section('title', 'تعديل بيانات السجين')
 
