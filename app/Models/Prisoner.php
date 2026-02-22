@@ -16,5 +16,21 @@ class Prisoner extends Model
         'date_of_birth',
         'is_active',
         'entry_date',
+        'prison_id',
     ];
+
+
+    public function prison()
+    {
+        return $this->belongsTo(Prison::class);
+    }
+
+    public function visits()
+    {
+        return $this->hasMany(Visit::class);
+    }
+    public function cases()
+    {
+        return $this->belongsToMany(CourtCase::class, 'prisoner_case');
+    }
 }
